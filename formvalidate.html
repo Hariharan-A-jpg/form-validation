@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   
+</head>
+<body>
+     <script>
+        function loginpage(params) {
+            
+        
+        let name = document.getElementById("name");
+        let email = document.getElementById("email");
+        let password = document.getElementById("password");
+        let dob = document.getElementById("dob");
+        let contact = document.getElementById("Contact");
+
+        if (name.value === "") {
+            alert("Name fill pannunga");
+        }
+        else if (email.value ===""){
+            alert("Email fill pannunga");
+
+        }
+        else if(password.value ===""){
+            alert("password fill pannunga");
+
+        }
+        else if (dob.value === "")
+        {
+            alert("Date of birth fill pannunga");
+        }
+        else if (contact.value ==="") {
+            alert("contact fill pannunga");
+        }
+        else {
+            alert("form fill aagivitathu");
+        }
+    }
+    </script>
+    <h1>
+        Login form validation
+    </h1>
+    <form id="login page">
+        <label>
+            <h2>Username:</h2>
+            <input type="text" id="name">
+        </label><br><br
+        <label>
+            <h2>Email:</h2>
+            <input type="email" id="email">
+        </label><br><br
+
+        < label>
+          <h2> Password:</h2> 
+        </label>
+            <input type="password" id="password">
+        </label><br><br>
+        <label>
+            <h2>DOB:</h2>
+            <input type="date" id="dob">
+        </label><br><br>
+        <label>
+            <h2>Contact:</h2>
+            <input type="number" id="Contact">
+        </label><br><br>
+
+      <button type="submit">Register</button>
+    </form>
+
+
+</body>
+</html>
